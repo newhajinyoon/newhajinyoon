@@ -40,18 +40,5 @@
 **[한독표](https://github.com/newhajinyoon/handokphyo)**<br>
 한자 한글 독음 표시 확장 프로그램
 
-**[제주어 입력기](https://github.com/newhajinyoon/web-jeju-typer)**<br>
-제주어 입력을 지원하는 웹 기반 입력기
-
-<br>
-
-## 팬게임 번역 및 실험적 프로젝트
-
-**언더테일 팬게임 번역**<br>
-[하드모드 (Director판)](https://youtu.be/vz5ItIRITjM?si=Z2y3G1OPTmCtnvwB) ﹒ [Red & Yellow](https://youtu.be/WP4sTyZjgFw?si=pgAUfCaAq0O2VpAL) ﹒ [Plugged Dream](https://www.youtube.com/watch?v=t1VVTIwAWoQ&t=15s)
-
-**언더테일 모드 실험**<br>
-[국한문혼용체 패치](https://www.youtube.com/watch?v=eEmbpydH-Jc) ﹒ [동남방언 패치](https://www.youtube.com/watch?v=tB7NSiSoMX0)
-
-**[국악기 SFZ](https://newhajinyoon.github.io/Gugak-SFZ/)**<br>
-국악기 음원을 SFZ 형식으로 배포하는 프로젝트
+**[Wearwebtoon](https://github.com/newhajinyoon/WearWebtoonApp)**<br>
+갤럭시 워치로 네이버 웹툰을
