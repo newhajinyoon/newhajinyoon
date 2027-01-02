@@ -7,7 +7,7 @@
 연락처: [Discord](https://discord.gg/URbAPkxJuN) | newhajinyoon@gmail.com
 
 
-[초코에몽 후원하기](https://im.jinyoon.kr/donate) ｜ [YouTube](https://www.youtube.com/@asdfjinyoon) ｜ [GitHub](https://github.com/newhajinyoon)<br>
+[[개인 페이지/포트폴리오]](https://im.jinyoon.kr/) | [초코에몽 후원하기](https://im.jinyoon.kr/donate)<br>
 <br><br>![Visitor Badge](https://komarev.com/ghpvc/?username=newhajinyoon&label=Visitors&color=blue&style=flat-square)
 
 
